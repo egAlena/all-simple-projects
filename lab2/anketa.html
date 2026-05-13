@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета</title>
+    <link rel="stylesheet" href="anketa.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="anketa.js" defer></script>
+</head>
+<body class="loading">
+    <div id="globalHeader" class="hidden">
+        <div class="header">
+            <img width="50px" style="border-radius:90px;" src="img/icon4.png" alt="icon">
+            <h3>What Holiday Matches Your Personality?</h3>
+        </div>
+
+        <div class="progress_bar_Conatainer">
+            <div class="progress">
+            </div>
+        </div>
+    </div>
+    
+    <div class="content">
+        <div class="block1 vidno" id="title" data-step="0">
+            <!-- image block -->
+            <div class="block1-1">
+                
+            </div>
+
+            <!-- info block -->
+            <div class="block1-2">
+                <h1 class="zag1">What Holiday Matches Your Personality?</h1>
+                <h2 class="zag2">Please take a few minutes to complete this quiz — it will help us better understand which holidays and moods resonate with you the most!</h2>
+                <button id="start_btn" class="nav-btn" data-target="first">Get Started!</button>
+            </div>
+        </div>
+
+        <div class="block2 nevidno" id="first" data-step="1">
+            <div class="quizBlock">
+                <h1 class="first" id="zag3">What’s your name? Or feel free to use any nickname!</h1>
+                <h2 class="second">We’d love to address you by name! Please enter it below</h2>
+
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+
+                <div id="bottomPanel1">
+                    <p>Step: 1/6</p>
+                    <div class="pustota"></div>
+                    <div class="btns">
+                        <button class="nav-btn" data-target="title" id="left_btn">&larr;</button>
+                        <button class="nav-btn" data-target="second">Next &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block3 nevidno" id="second" data-step="2">
+            <div class="quizBlock">
+                <h1 class="first" id="zag4">Pick the colors you like best:</h1>
+
+                <div class="block3-1">
+                    <div class="checkbox-group">
+                        <label class="color"><input type="checkbox" name="color" value="NewYear">Bright red or silver </label>
+                        <label class="color"><input type="checkbox" name="color" value="Birthday">Blue or purple </label>
+                        <label class="color"><input type="checkbox" name="color" value="ValentinesDay">Pink or red </label>
+                        <label class="color"><input type="checkbox" name="color" value="Easter">Yellow or green </label>
+                    </div>
+
+                    <div class="block3-2"></div>
+                </div>
+
+                <div id="bottomPanel2">
+                    <p>Step: 2/6</p>
+                    <div class="pustota"></div>
+                    <div class="btns">
+                        <button class="nav-btn" data-target="first" id="left_btn">&larr;</button>
+                        <button class="nav-btn" data-target="third">Next &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block4 nevidno" id="third" data-step="3">
+            <div class="quizBlock">
+                <h1 class="first" id="zag5">Which season feels closest to you?</h1>
+
+                <div class="radio-group">
+                    <div class="block4-1">
+                        <label class="season"><input type="radio" name="season" value="NewYear">Winter — a time of sparkling lights and snow</label>
+                        <label class="season"><input type="radio" name="season" value="Birthday">Autumn — cozy moments and warm light at home</label>
+                    </div>
+                    <div class="block4-2">
+                        <label class="season"><input type="radio" name="season" value="ValentinesDay">Spring — the bloom of love and tenderness</label>
+                        <label class="season"><input type="radio" name="season" value="Easter">Summer — awakening nature and new beginnings </label>
+                    </div>
+                </div>
+
+                <div id="bottomPanel3">
+                    <p>Step: 3/6</p>
+                    <div class="pustota"></div>
+                    <div class="btns">
+                        <button class="nav-btn" data-target="second" id="left_btn">&larr;</button>
+                        <button class="nav-btn" data-target="fourth">Next &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block5 nevidno" id="fourth" data-step="4">
+            <div class="quizBlock">
+                <h1 class="first" id="zag6">What gift would make you happiest?</h1>
+                <h2 class="second">There are no wrong answers — just go with your first feeling!</h2>
+
+                <select id="gift" name="gift">
+                    <option disabled selected>Choose what you like best!</option>
+                    <option value="NewYear">Carefully bought cute and bright gifts</option>
+                    <option value="Birthday">Handmade gifts from the bottom of heart</option>
+                    <option value="ValentinesDay">A romantic and sweet keepsake</option>
+                    <option value="Easter">A bouquet of your favorite flowers</option>
+                </select>
+
+                <div id="bottomPanel4">
+                    <p>Step: 4/6</p>
+                    <div class="pustota"></div>
+                    <div class="btns">
+                        <button class="nav-btn" data-target="third" id="left_btn">&larr;</button>
+                        <button class="nav-btn" data-target="fifth">Next &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block6 nevidno" id="fifth" data-step="5">
+            <div class="quizBlock">
+                <h1 class="first" id="zag7">What style of clothing speaks to you?</h1>
+
+                <div class="images">
+                    <input type="radio" id="img1" name="image-choice" value="NewYear">
+                    <label for="img1">
+                        <img src="img\OutfitN.jpeg" alt="Image 1">
+                    </label>
+
+                    <input type="radio" id="img2" name="image-choice" value="Birthday">
+                    <label for="img2">
+                        <img src="img\OutfitB4.jpeg" alt="Image 2">
+                    </label>
+
+                    <input type="radio" id="img3" name="image-choice" value="ValentinesDay">
+                    <label for="img3">
+                        <img src="img\OutfitV1.jpeg" alt="Image 3">
+                    </label>
+
+                    <input type="radio" id="img4" name="image-choice" value="Easter">
+                    <label for="img4">
+                        <img src="img\OutfitE1.jpeg" alt="Image 4">
+                    </label>
+                </div>
+
+                <div id="bottomPanel5">
+                    <p>Step: 5/6</p>
+                    <div class="pustota"></div>
+                    <div class="btns">
+                        <button class="nav-btn" data-target="fourth" id="left_btn">&larr;</button>
+                        <button class="nav-btn" data-target="sixth">Next &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block7 nevidno" id="sixth" data-step="6">
+            <div class="quizBlock">
+                <h1 class="first" id="zag8">We’d Love to Hear From You!</h1>
+                <h2 class="second">Leave your email for the results and tell us what you think — feedback, ideas, or anything at all!</h2>
+               
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+
+                <textarea name="feedback" id="feedback" placeholder="Message box for your thoughts, feedback, or just to say hi!"></textarea>
+
+                <div id="bottomPanel6">
+                    <p>Step: 6/6</p>
+                    <div class="pustota"></div>
+                    <div class="btns">
+                        <button class="nav-btn" data-target="fifth" id="left_btn">&larr;</button>
+                        <input class="nav-btn" data-target="result" type="submit" value="Submit">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="block8 nevidno" id="result" data-step="7">
+            
+            <!-- info block -->
+            <div class="block1-2">
+                <h1 class="zag1">Bright as Easter!</h1>
+                <h2 class="zag2">You embody Easter — full of optimism and light. You appreciate the power of new beginnings and cherish the beauty of nature. Simple joys bring you happiness. <br> <br> I hope you enjoyed our test and recommend it to your friends!</h2>
+                <button id="start_btn" class="nav-btn" data-target="title">Back to Start</button>
+            </div>
+            
+            <!-- image block -->
+            <div class="block8-1">
+                
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

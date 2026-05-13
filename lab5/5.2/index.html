@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5.2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <script src="js.js" defer></script>
+</head>
+<body>
+    <div>
+        <h1 id="result">Memory</h1>
+
+        <div id="gamezone">
+            <button id="btn" onclick="start();">Play</button>
+
+            <button id="re_btn" onclick="location.reload(); return false;">Play again</button>
+
+            <div id="cards">
+                <div class="col">
+                    <div  id="box1" class="card" onclick="ClickBox(this,1);"></div>
+                    <div  id="box2" class="card" onclick="ClickBox(this,2);"></div>
+                    <div  id="box3" class="card" onclick="ClickBox(this,3);"></div>
+                    <div  id="box4" class="card" onclick="ClickBox(this,4);"></div>
+                </div>
+
+                <div class="col">
+                    <div  id="box5" class="card" onclick="ClickBox(this,5);"></div>
+                    <div  id="box6" class="card" onclick="ClickBox(this,6);"></div>
+                    <div  id="box7" class="card" onclick="ClickBox(this,7);"></div>
+                    <div  id="box8" class="card" onclick="ClickBox(this,8);"></div>
+                </div>
+
+                <div class="col">
+                    <div  id="box9" class="card" onclick="ClickBox(this,9);"></div>
+                    <div  id="box10" class="card" onclick="ClickBox(this,10);"></div>
+                    <div  id="box11" class="card" onclick="ClickBox(this,11);"></div>
+                    <div  id="box12" class="card" onclick="ClickBox(this,12);"></div>
+                </div>
+
+                <div class="col">
+                    <div id="box13" class="card" onclick="ClickBox(this,13);"></div>
+                    <div id="box14" class="card" onclick="ClickBox(this,14);"></div>
+                    <div id="box15" class="card" onclick="ClickBox(this,15);"></div>
+                    <div id="box16" class="card" onclick="ClickBox(this,16);"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

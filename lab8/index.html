@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <title>Лабораторная работа 8</title>
+</head>
+<body>
+    <h1 class="zag1">Voting</h1>
+    <div id="main"><!-- корневой компонент --></div>
+
+    <script type="text/babel">
+        const cakeName = ["Cake 1", "Cake 2", "Cake 3", "Cake 4"];
+        const image = ["images/cake1.jfif", "images/cake2.jfif", "images/cake3.jfif", "images/cake4.jfif"];
+
+        // объекты со стилями
+        const divStyle = {
+            position: "relative",
+            display: "block", 
+            width: "300px", 
+            height: "300px",
+            borderRadius: "20px", 
+            margin: "10px"
+        };
+        const imgStyle = {
+            width: "300px",
+            borderRadius: "20px",
+            zIndex: "0"
+        };
+        const h1Style = {
+            position: "absolute", 
+            top: "10px",
+            left: "80px", 
+            zIndex: "1", 
+            margin: "0", 
+            backgroundColor:"#8C2F39",
+            width: "150px", 
+            height: "40px",
+            borderRadius: "5px",
+
+            fontFamily: "Bebas Neue",
+            fontWeight: "400",
+            fontStyle: "normal",
+            fontSize: "35px",
+            color: "#F7F0E6",
+            textAlign: "center"
+        };
+        const btnStyle = {
+            position: "absolute", 
+            bottom: "20px",
+            left: "20px", 
+            zIndex: "1", 
+            margin: "0", 
+            backgroundColor:"#8C2F39",
+            width: "50px", 
+            height: "50px",
+            borderRadius: "10px", 
+            border: "none", 
+            padding: "0"
+        };
+        const pStyle = {
+            position: "absolute", 
+            bottom: "20px",
+            right: "20px", 
+            zIndex: "1", 
+            margin: "0", 
+            backgroundColor:"#8C2F39",
+            width: "50px", 
+            height: "50px",
+            borderRadius: "10px",
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+
+            fontFamily: "Bebas Neue",
+            fontWeight: "400",
+            fontStyle: "normal",
+            fontSize: "30px",
+            color: "#F7F0E6",
+        };
+
+
+        const Block = (props) => {
+            //объявляем переменную состояния (likeCount), первоначальное состояние likeCount=0
+            const [likeCount, setIndex] = React.useState(0);
+            //стрелочная функция для увеличения голосов
+            const plusLike = () => setIndex(likeCount + 1);
+            //возвращаем компонент
+            return (
+            <div style={divStyle}>
+                <img style={imgStyle} src={props.listImg}/>
+                <h1 style={h1Style}>{props.listName}</h1>
+                <button style={btnStyle} onClick={plusLike}><img width="40px" src="images\btn.png"/></button>
+                <p style={pStyle}>{likeCount}</p>
+            </div>)
+        };
+
+        const MyComponent = () => cakeName.map((user, key) =>
+        <Block key={key} listName={user}
+        listImg={image[key]} />);
+
+        ReactDOM.render(<MyComponent/>, document.getElementById("main"));  
+    </script>
+</body>
+</html>

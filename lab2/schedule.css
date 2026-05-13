@@ -1,0 +1,474 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.target{
+    scroll-margin-top: 100px;
+}
+
+/* Начальное состояние: полностью белый фон, содержимое скрыто */
+body.loading {
+  background-color: #f4f6f8;
+  overflow: hidden; /* чтобы не было прокрутки во время загрузки */
+}
+
+.content {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out; /* плавное появление */
+}
+
+/* Когда класс 'loaded' добавлен, показываем содержимое */
+body.loaded .content {
+  opacity: 1;
+}
+
+body {
+    background-color: #f4f6f8;
+    margin: 0;
+}
+
+header{
+    width: 100%;
+    height: 100%;
+    background-color: #F5BBB9;
+    margin: 0;
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background-color: #F7F0E6;
+}
+
+footer{
+    width: 100%;
+    height: 100%;
+    background-color: #F5BBB9;
+    padding-bottom: 30px;
+}
+
+/* НАВИГАЦИЯ */
+.upButton{
+    position: fixed; /* закрепляем */
+    bottom: 0;                /* указываем, что оно должно быть внизу */
+    right: 30px;
+    z-index: 1000;         /* чтобы было поверх другого контента */
+}
+
+.navigation{
+    position: fixed;       /* закрепляем */
+    top: 0;                /* указываем, что оно должно быть вверху */
+    left: 0;               /* слева */
+    width: 100%;           /* чтобы растянуть по всей ширине */
+    z-index: 1000;         /* чтобы было поверх другого контента */
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #F5BBB9;
+    height: 100px;
+}
+
+.navigation ul{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    align-items: center;
+    padding: 0;
+}
+
+ul li{
+    text-align: center;
+    list-style: none;
+    margin: 0.8% auto;
+    font-size: 20px;
+    font-family: Bernard MT;
+    line-height: 1.25;
+    font-weight: 500;
+    width: calc(100% / 9);
+    color:  #F7F0E6;
+}
+
+a {
+    all: unset;            /* Сброс всех наследуемых и установленных стилей */
+    cursor: pointer;
+}
+
+ul li a button{
+    background: none;       /* Убирает фон */
+    border: none;           /* Убирает рамку */
+    padding: 0;             /* Убирает внутренние отступы (по желанию) */
+    margin: 0;              /* Убирает внешние отступы (по желанию) */
+    color: inherit;         /* Наследует цвет текста */
+    font: inherit;          /* Наследует стиль шрифта */
+    cursor: pointer;
+
+    width: 85%;
+    height: 45px;
+}
+
+.btn{
+    background-color: #8C2F39 ;
+    border: none;
+    border-radius: 30px;
+    width: 100%;
+    height: 48px;
+    margin: 30px;
+
+    font-family: "Bebas Neue", sans-serif;
+    color:  #F7F0E6;
+    font-size: 23px;
+    font-weight: 500;
+    text-align: center;
+}
+
+ul li a button:hover{
+    background-color: #F7F0E6;
+    border: none;
+    color:  #F5BBB9;
+    border-radius: 30px;
+    /* width: 100%;
+    height: 48px; */
+} 
+
+/* ЗАГОЛОВКИ */
+
+h1 {
+    text-align: center;
+    color:  #F7F0E6;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 100px;
+}
+
+.z1{
+    margin: auto;
+    padding-top: 105px;
+}
+
+.z2{
+    margin: auto;
+}
+
+/* ЛЕНТА АНИМАЦИЯ */
+.lenta_text{
+    margin: 20px auto 0 auto;
+    width: 100%;
+    height: 70px;
+    background-color: #E8B64D;
+    overflow: hidden;
+}
+
+
+
+.text1{
+    width: 100%;
+    height: 100%;
+    animation-name: text_lenta;
+    animation-iteration-count: infinite;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    position: relative;
+    top: -25px;
+}
+
+@keyframes text_lenta {
+    0%{
+        opacity: 1;
+        transform: translateX(0%);
+    }
+
+    50%{
+        opacity: 1;
+        transform: translateX(-100%);
+    }
+    51%{
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    52%{
+        opacity: 0;
+        transform: translateX(93%);
+    }
+
+    53%{
+        opacity: 1;
+        transform: translateX(93%);
+    }
+
+    100%{
+        opacity: 1;
+        transform: translateX(0%);
+    }
+}
+
+.text1 h2{
+    text-align: center;
+    color:  #F7F0E6;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+    height: 80%;
+    padding: 10px;
+    word-spacing: 40px;
+    width: 100%;
+}
+
+.text2{
+    width: 100%;
+    height: 100%;
+    animation-name: text_lenta2;
+    animation-iteration-count: infinite;
+    animation-duration: 20s;
+    animation-timing-function: linear;
+    position: relative;
+    top: -125px;
+}
+
+@keyframes text_lenta2 {
+    0%{
+        opacity: 1;
+        transform: translateX(100%);
+    }
+
+    50%{
+        opacity: 1;
+        transform: translateX(0%);
+    }
+    51%{
+        opacity: 1;
+        transform: translateX(-2%);
+    }
+
+    52%{
+        opacity: 1;
+        transform: translateX(-4%);
+    }
+
+    53%{
+        opacity: 1;
+        transform: translateX(-6%);
+    }
+
+    100%{
+        opacity: 1;
+        transform: translateX(-100%);
+    }
+}
+
+.text2 h2{
+    text-align: center;
+    color:  #F7F0E6;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+    height: 80%;
+    padding: 10px;
+    word-spacing: 40px;
+    width: 100%;
+}
+
+.krasota1{
+    width: 100%;
+    height: 650px;
+    background-image: url("shedule img's/krasota1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* О нас */
+#about_us{
+    background-color: #F7F0E6;
+    width: 100%;
+    padding: 50px 0;
+}
+
+.z3{
+    text-align: center;
+    font-size: 60px;
+    margin: 0;
+    margin-bottom: 30px;
+    font-family: "Bebas Neue", sans-serif;
+    color: #8C2F39;
+}
+
+.block1{
+    display: flex;
+    justify-content: center;
+    width: 100;
+}
+
+.image1{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.block1Text{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 50px 0 0;
+        font-size: 30px;
+        font-family: "Bebas Neue", sans-serif;
+        opacity: 0;
+        transform: translateX(-80px);
+        transition: opacity 1s ease-out, transform 1s ease-out;
+        color: #8C2F39;
+}
+
+.block1Text.active{
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.block1 img{
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+/* красота 2 */
+.krasota2{
+    width: 100%;
+    height: 650px;
+    background-image: url("shedule img's/krasota3.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ТАБЛИЦА РАСПИСАНИЕ */
+
+#shedule{
+    text-align: center;
+    font-size: 60px;
+    margin: 30px 0 30px 0;
+    font-family: "Bebas Neue", sans-serif;
+    color: #5a141b;
+}
+
+.tablitsa{
+    padding-bottom: 80px;
+}
+
+table {
+    width: 100%;
+    max-width: 1200px;
+    height: 500px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #F5BBB9; /* персиковый цвет для заголовка */
+    color: white;
+    height: 65px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+    font-family: Bernard MT;
+  }
+
+th {
+    font-weight: normal;
+    letter-spacing: 1px;
+    font-size: 20px;
+    border-left: 2px solid #e1928f;
+}
+
+th:first-child{
+    border-left: none;
+}
+
+td{
+    border-left: 2px solid #ddd;
+    font-family: Bernard MT;
+    color: #5a141b;
+}
+
+td:first-child{
+    border-left: none;
+}
+
+td:hover {
+    background-color: #fcf0f0; /* эффект при наведении */
+}
+
+/* красота 3 */
+.krasota3{
+    width: 100%;
+    height: 650px;
+    background-image: url("shedule img's/krasota6.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* footer */
+.block2{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 0;
+}
+
+.block2-1{
+    width: 20%;
+}
+
+.block2-2{
+    width: 80%;
+    padding-top: 20px;
+}
+
+.block2-1 ul li{
+    margin-left: 0;
+}
+.block2-1 ul li a button{
+    width: 90px;
+    height: 40px;
+}
+ 
+.z4{
+    color:  #F7F0E6;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    margin: 0;
+    margin-left: 100px;
+}
+.z5{
+    color:  #F7F0E6;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    margin: 0;
+    margin-left: 260px;
+}
+.z6{
+    color:  #F7F0E6;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    margin: 0;
+    margin-left: 256px;
+}

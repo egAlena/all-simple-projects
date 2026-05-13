@@ -1,0 +1,54 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+
+.question{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+}
+
+h2{
+    font-size: 30px;
+}
+
+.radio{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+}
+
+.radio label{
+    margin: 10px;
+    font-size: 25px;
+}
+
+.radio label input{
+    margin-right: 10px;
+}
+
+button{
+    margin: 30px 525px; 
+    width: 200px;
+    height: 60px;
+
+    border: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: rgb(156, 156, 156);
+}
+
+#result{
+    margin: 100px;
+}

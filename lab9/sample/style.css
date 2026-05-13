@@ -1,0 +1,48 @@
+body{
+  width: 890px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+p{
+  font-family: Times;
+  margin: 0 0 20px 0;
+}
+p, li{
+  line-height:20px;
+}
+h2{
+  color: maroon;
+}
+header#page_header, footer#page_footer{
+  width:100%;
+}
+footer#page_footer{
+  float:left;
+}
+#page_header nav ul li, #page_footer nav ul li{
+  margin:0 10px 0 0;
+  padding:0;
+  display: inline;
+}
+section#posts{
+  float:left;
+  width:70%;
+}
+section#sidebar{
+  float:right;
+  width: 28%;
+  margin-left: 10px;
+  margin-top:50px;
+}
+section#h2>p{
+  float:left;
+  width:65%;
+}
+section#h2>aside{
+  float:right;
+  width:35%;
+  margin-right: 10px;
+}
+article.post>img{
+  width: 100%;
+}

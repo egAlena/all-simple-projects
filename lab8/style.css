@@ -1,0 +1,24 @@
+body{
+    background-color: #F7F0E6;
+    display: flex;
+    justify-content: center;
+    padding: 20px 50px;
+    align-items: center;
+    flex-direction: column;
+}
+
+.zag1{
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 80px;
+    color: #8C2F39;
+    margin: 0;
+}
+
+#main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}

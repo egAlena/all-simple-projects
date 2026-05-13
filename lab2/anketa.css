@@ -1,0 +1,633 @@
+
+/* Начальное состояние: полностью белый фон, содержимое скрыто */
+body.loading {
+  background-color: #f4f6f8;
+  overflow: hidden; /* чтобы не было прокрутки во время загрузки */
+}
+
+#globalHeader.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+#globalHeader.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+#globalHeader {
+  transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; inset: 0;
+}
+
+.header{
+  display: flex;
+  justify-content: left;
+  flex-direction: row;
+  align-items: center;
+  padding: 0 0 0 70px;
+  height: 95px;
+  background-color: #eee3d4;
+}
+
+h3{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 35px;
+  text-align: left;
+  color: #8C2F39;
+  margin-left: 5px;
+}
+
+.progress_bar_Conatainer {
+  height: 5px;
+  background: #DCCBA9;
+}
+.progress {
+  height: 100%;
+  width: 0%;
+  background: #8C2F39;
+  transition: width 0.5s ease;
+}
+
+
+.content {
+  opacity: 0;
+  transition: opacity 2s ease-in-out; /* плавное появление */
+  position: relative; 
+  height: 547px; 
+  overflow: hidden;
+}
+
+/* Когда класс 'loaded' добавлен, показываем содержимое */
+body.loaded .content {
+  opacity: 1;
+}
+
+
+body{
+    margin: 0;
+    /* overflow: hidden; */
+}
+
+.block1.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block1.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block1{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 550px;
+  transition: opacity .5s ease-in-out, visibility .5s ease-in-out;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; inset: 0;
+}
+
+.block1-1{
+  width: 50%;
+  height: 100%;
+  background-image: url("img/img3.jpeg");
+  background-size: auto;
+  background-position: center;
+  /* background-attachment: fixed; */
+}
+
+
+.block1-2{
+  width: 50%;
+  height: 100%; 
+  background-color:#F7F0E6;
+}
+
+.zag1{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 55px;
+  margin: 80px 0 0 50px;
+  color: #8C2F39;
+}
+
+.zag2{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 30px;
+  text-align: left;
+  margin: 40px 0 0 50px;
+  color: #8C2F39;
+}
+
+#start_btn{
+  margin: 40px 0 0  50px;
+}
+
+
+.block2.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block2.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block2{
+  transition: opacity .5s ease-in-out, visibility .5s ease-in-out;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; 
+  inset: 100px 0 0 0;
+}
+
+.quizBlock{
+  background-color: #F7F0E6;
+  display: flex;
+  flex-direction: column;
+  padding: 0 100px;
+  height: 100%;
+}
+
+.first{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 45px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+#zag3{
+    margin: 50px 45px 10px 45px;
+}
+
+.second{
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 25px;
+  text-align: left;
+  color: #8C2F39;
+  margin: 0 45px 0 45px;
+}
+
+input[type="text"]{
+  height: 70px;
+  border: none;
+  outline: none;
+  background-color: #eee3d4;
+  padding: 5px 20px;
+  margin: 50px 45px 0 45px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 35px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+#bottomPanel1{
+  display: flex;
+  padding: 0 45px;
+  padding-top: 90px;
+}
+
+p{
+  width: 25%;
+  font-family: "Bebas Neue", sans-serif;
+  font-style: normal;
+  font-size: 20px;
+  text-align: left;
+  color: #8C2F39;
+  opacity: 50%;
+}
+
+.pustota{
+  width: 50%;
+}
+
+.btns{
+  display: flex;
+  justify-content: right;
+  width: 25%;
+}
+
+#left_btn{
+  margin-right: 5px;
+  width: 60px;
+  height: 50px;
+  background-color: #F7F0E6;
+  border: 2px solid #8C2F39;
+  border-radius: 10px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 23px;
+  font-weight: 500;
+  text-align: center;
+  color: #8C2F39;
+}
+
+#left_btn:hover{
+  cursor: pointer;
+}
+
+.nav-btn{
+  width: 130px;
+  height: 50px;
+  background-color: #8C2F39;
+  border: none;
+  border-radius: 10px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 23px;
+  font-weight: 500;
+  text-align: center;
+  color: #F7F0E6;
+}
+
+.nav-btn:hover{
+  cursor: pointer;
+}
+
+.block3.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block3.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block3{
+  transition: opacity .5s ease, visibility .5s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; 
+  inset: 100px 0 0 0;
+}
+
+#zag4{
+  margin: 45px 0 10px 45px;
+}
+
+.block3-1{
+  display: flex;
+  justify-content: center;
+  height: 300px;
+  padding: 0 45px;
+}
+
+.checkbox-group{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 50%;
+  padding: 0 40px 0 0;
+}
+
+.color{
+  width: 100%;
+  height: 50px;
+  background-color: #eee3d4;
+  border-radius: 5px;
+  margin: 5px 0px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 25px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+input[type="checkbox"]{
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  margin: 15px 15px 15px 20px ;
+}
+
+.block3-2{
+  border-radius: 5px;
+  width: 50%;
+  background-image: url("img/img6.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+
+#bottomPanel2{
+  display: flex;
+  padding: 10px 45px;
+}
+
+.block4.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block4.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block4{
+  transition: opacity .5s ease, visibility .5s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; 
+  inset: 100px 0 0 0;
+}
+
+#zag5{
+  margin: 45px 0 10px 45px;
+}
+
+.radio-group{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  padding: 0 45px;
+  margin: 20px 0;
+}
+
+.block4-1{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 50%;
+  padding-right: 10px;
+}
+
+.block4-2{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 50%;
+  padding-left: 10px;
+}
+
+.season{
+  width: 100%;
+  height: 75px;
+  background-color: #eee3d4;
+  border-radius: 5px;
+  margin: 10px 0px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 25px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+input[type="radio"]{
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  margin: 15px 15px 15px 20px ;
+}
+
+#bottomPanel3{
+  display: flex;
+  padding: 20px 45px;
+}
+
+.block5.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block5.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block5{
+  transition: opacity .5s ease, visibility .5s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; 
+  inset: 100px 0 0 0;
+}
+
+#zag6{
+  margin: 45px 0 10px 45px;
+}
+
+#gift{
+  height: 55px;
+  border: none;
+  outline: none;
+  background-color: #eee3d4;
+  padding: 5px 20px;
+  margin: 40px 45px 0 45px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 20px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+#bottomPanel4{
+  display: flex;
+  padding: 0 45px;
+  padding-top: 120px;
+}
+
+.block6.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block6.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block6{
+  transition: opacity .5s ease, visibility .5s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; 
+  inset: 100px 0 0 0;
+}
+
+#zag7{
+  margin: 35px 0 10px 45px;
+}
+
+.images {
+  display: flex;
+  gap: 15px;
+  margin: 0 45px;
+}
+
+  /* Скрываем настоящие радио-кнопки */
+.images input[type="radio"] {
+  display: none;
+}
+
+.images label {
+  cursor: pointer;
+  border: 3px solid transparent;
+  border-radius: 8px;
+  display: inline-block;
+  overflow: hidden;
+  width: 200px;
+  height: 250px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+  margin: 0 20px;
+}
+
+.images label img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+  /* Подсветка выбранного изображения */
+.images input[type="radio"]:checked + label {
+  border-color: #a23f49;
+  box-shadow: 0 0 10px #8C2F39;
+}
+
+#bottomPanel5{
+  display: flex;
+  padding: 0 45px;
+  padding-top: 10px;
+}
+
+.block7.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block7.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block7{
+  transition: opacity .5s ease, visibility .5s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; 
+  inset: 100px 0 0 0;
+}
+
+#zag8{
+    margin: 50px 45px 10px 45px;
+}
+
+input[type="email"]{
+  height: 50px;
+  border: none;
+  outline: none;
+  background-color: #eee3d4;
+  padding: 5px 20px;
+  margin: 10px 45px 10px 45px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 30px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+#feedback{
+  height: 100px;
+  border: none;
+  outline: none;
+  background-color: #eee3d4;
+  padding: 5px 20px;
+  margin: 5px 45px 0 45px;
+
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: lighter;
+  font-style: normal;
+  font-size: 30px;
+  text-align: left;
+  color: #8C2F39;
+}
+
+#bottomPanel6{
+  display: flex;
+  padding: 0 45px;
+  padding-top: 10px;
+}
+
+.block8.nevidno{
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.block8.vidno{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.block8{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 550px;
+  transition: opacity .5s ease-in-out, visibility .5s ease-in-out;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;    /* не реагировать на клики, когда скрыт */
+  position: absolute; inset: 0;
+}
+
+.block8-1{
+  width: 50%;
+  height: 100%;
+  background-image: url("img/Easter egg2.jpeg");
+  background-size: auto;
+  background-position: center;
+}
